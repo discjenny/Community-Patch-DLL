@@ -1,0 +1,8 @@
+[project]
+name = "smart-ai-gui"
+version = "0.1.0"
+description = "Smart AI handicap editor"
+requires-python = ">=3.11"
+
+[project.scripts]
+smart-ai-gui = "main:main"
